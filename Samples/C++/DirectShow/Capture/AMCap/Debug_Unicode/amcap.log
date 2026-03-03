@@ -1,0 +1,31 @@
+﻿生成启动时间为 2014/9/16 12:33:29。
+     1>项目“D:\Extras\DirectShow\Samples\C++\DirectShow\Capture\AMCap\amcap.vcxproj”在节点 2 上(Rebuild 个目标)。
+     1>ClCompile:
+         D:\Program Files\VC\bin\CL.exe /c /I..\..\BaseClasses /I..\..\..\..\..\include /Zi /nologo /W4 /WX- /Od /Oy- /D _WINDOWS /D WINVER=0x0400 /D DEBUG /D _DEBUG /D _WIN32_WINNT=0x400 /D WIN32 /D UNICODE /D _UNICODE /D UNICODE /Gm- /EHsc /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo".\Debug_Unicode/" /Fd".\Debug_Unicode/vc120.pdb" /Gd /TP /analyze- /errorReport:prompt SampleCGB.cpp amcap.cpp crossbar.cpp status.cpp stdafx.cpp
+         SampleCGB.cpp
+         amcap.cpp
+     1>amcap.cpp(2699): warning C4996: 'wcsncpy': This function or variable may be unsafe. Consider using wcsncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 D:\Program Files\VC\include\string.h(323) : 参见“wcsncpy”的声明
+     1>amcap.cpp(2700): warning C4996: 'wcsncpy': This function or variable may be unsafe. Consider using wcsncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 D:\Program Files\VC\include\string.h(323) : 参见“wcsncpy”的声明
+     1>amcap.cpp(4422): warning C4996: 'wcsncpy': This function or variable may be unsafe. Consider using wcsncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 D:\Program Files\VC\include\string.h(323) : 参见“wcsncpy”的声明
+         crossbar.cpp
+         status.cpp
+         stdafx.cpp
+         正在生成代码...
+       ResourceCompile:
+         C:\Program Files\Windows Kits\8.1\bin\x86\rc.exe /D _DEBUG /D WIN32 /D _UNICODE /D UNICODE /l"0x0409" /I..\..\BaseClasses /nologo /fo".\Debug_Unicode\amcap.res" amcap.rc 
+       Link:
+         D:\Program Files\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:".\Debug_Unicode/amcap.exe" /INCREMENTAL /NOLOGO /LIBPATH:D:\Extras\DirectShow\Samples\C++\DirectShow\BaseClasses\Debug_Unicode /LIBPATH:D:\Extras\DirectShow\Lib /LIBPATH:"C:\Program Files\Windows Kits\8.1\lib\winv6.3\um\x86" ..\..\baseclasses\debug_unicode\strmbasd.lib quartz.lib winmm.lib msacm32.lib olepro32.lib strmiids.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /NODEFAULTLIB:"libcd libcmtd" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:".\Debug_Unicode\amcap.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\Debug_Unicode\amcap.lib" /MACHINE:X86 /SAFESEH /MACHINE:I386 /IGNORE:4089 /IGNORE:4098 .\Debug_Unicode\amcap.res
+         .\Debug_Unicode/SampleCGB.obj
+         .\Debug_Unicode/amcap.obj
+         .\Debug_Unicode/crossbar.obj
+         .\Debug_Unicode/status.obj
+         .\Debug_Unicode/stdafx.obj
+         amcap.vcxproj -> D:\Extras\DirectShow\Samples\C++\DirectShow\Capture\AMCap\.\Debug_Unicode\amcap.exe
+     1>已完成生成项目“D:\Extras\DirectShow\Samples\C++\DirectShow\Capture\AMCap\amcap.vcxproj”(Rebuild 个目标)的操作。
+
+生成成功。
+
+已用时间 00:00:05.43

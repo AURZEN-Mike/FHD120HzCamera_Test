@@ -1,0 +1,82 @@
+﻿生成启动时间为 2014/9/16 12:32:47。
+     1>项目“D:\Extras\DirectShow\Samples\C++\DirectShow\BaseClasses\baseclasses.vcxproj”在节点 2 上(Rebuild 个目标)。
+     1>ClCompile:
+         D:\Program Files\VC\bin\CL.exe /c /I. /I..\..\..\..\include /Zi /nologo /W3 /WX- /Od /Oy- /D _DEBUG /D FILTER_DLL /D _MBCS /D _LIB /D _WIN32_DCOM /D DEBUG /D WINVER=0x400 /D WIN32 /D UNICODE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yc"streams.h" /Fp".\Debug_Unicode/baseclasses.pch" /Fo".\Debug_Unicode/" /Fd".\Debug_Unicode/vc120.pdb" /Gz /TP /analyze- /errorReport:prompt dllentry.cpp
+         dllentry.cpp
+     1>dllentry.cpp(279): warning C4996: 'GetVersionExW': 被声明为已否决
+                 C:\Program Files\Windows Kits\8.1\Include\um\sysinfoapi.h(442) : 参见“GetVersionExW”的声明
+         D:\Program Files\VC\bin\CL.exe /c /I. /I..\..\..\..\include /Zi /nologo /W3 /WX- /Od /Oy- /D _DEBUG /D FILTER_DLL /D _MBCS /D _LIB /D _WIN32_DCOM /D DEBUG /D WINVER=0x400 /D WIN32 /D UNICODE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"streams.h" /Fp".\Debug_Unicode/baseclasses.pch" /Fo".\Debug_Unicode/" /Fd".\Debug_Unicode/vc120.pdb" /Gz /TP /analyze- /errorReport:prompt amextra.cpp amfilter.cpp amvideo.cpp combase.cpp cprop.cpp ctlutil.cpp ddmm.cpp dllsetup.cpp mtype.cpp outputq.cpp pstream.cpp pullpin.cpp refclock.cpp renbase.cpp schedule.cpp seekpt.cpp source.cpp strmctl.cpp sysclock.cpp transfrm.cpp transip.cpp videoctl.cpp vtrans.cpp winctrl.cpp winutil.cpp wxdebug.cpp wxlist.cpp wxutil.cpp
+         amextra.cpp
+         amfilter.cpp
+         amvideo.cpp
+         combase.cpp
+         cprop.cpp
+         ctlutil.cpp
+         ddmm.cpp
+         dllsetup.cpp
+         mtype.cpp
+         outputq.cpp
+         pstream.cpp
+         pullpin.cpp
+         refclock.cpp
+         renbase.cpp
+         schedule.cpp
+         seekpt.cpp
+         source.cpp
+         strmctl.cpp
+         sysclock.cpp
+         transfrm.cpp
+         正在生成代码...
+         正在编译...
+         transip.cpp
+         videoctl.cpp
+         vtrans.cpp
+         winctrl.cpp
+         winutil.cpp
+         wxdebug.cpp
+     1>wxdebug.cpp(11): warning C4603: “_WINDLL”: 未定义宏或在预编译头使用后定义发生改变
+                 将宏添加到预编译头中，而不是在此处定义
+                 wxdebug.cpp(13) : 使用预编译头
+         wxlist.cpp
+         wxutil.cpp
+     1>wxutil.cpp(1228): warning C4996: 'GetVersionExW': 被声明为已否决
+                 C:\Program Files\Windows Kits\8.1\Include\um\sysinfoapi.h(442) : 参见“GetVersionExW”的声明
+         正在生成代码...
+     1>C:\Program Files\MSBuild\Microsoft.Cpp\v4.0\V120\Microsoft.CppBuild.targets(1354,5): warning MSB8012: TargetPath(D:\Extras\DirectShow\Samples\C++\DirectShow\BaseClasses\.\Debug_Unicode\BaseClasses.lib) does not match the Library's OutputFile property value (D:\Extras\DirectShow\Samples\C++\DirectShow\BaseClasses\Debug_Unicode\strmbasd.lib). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
+     1>C:\Program Files\MSBuild\Microsoft.Cpp\v4.0\V120\Microsoft.CppBuild.targets(1356,5): warning MSB8012: TargetName(BaseClasses) does not match the Library's OutputFile property value (strmbasd). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
+       Lib:
+         D:\Program Files\VC\bin\Lib.exe /OUT:"Debug_Unicode\strmbasd.lib" /NOLOGO ..\..\..\..\lib\x86\strmiids.lib  /nodefaultlib  .\Debug_Unicode/amextra.obj
+         .\Debug_Unicode/amfilter.obj
+         .\Debug_Unicode/amvideo.obj
+         .\Debug_Unicode/combase.obj
+         .\Debug_Unicode/cprop.obj
+         .\Debug_Unicode/ctlutil.obj
+         .\Debug_Unicode/ddmm.obj
+         .\Debug_Unicode/dllentry.obj
+         .\Debug_Unicode/dllsetup.obj
+         .\Debug_Unicode/mtype.obj
+         .\Debug_Unicode/outputq.obj
+         .\Debug_Unicode/pstream.obj
+         .\Debug_Unicode/pullpin.obj
+         .\Debug_Unicode/refclock.obj
+         .\Debug_Unicode/renbase.obj
+         .\Debug_Unicode/schedule.obj
+         .\Debug_Unicode/seekpt.obj
+         .\Debug_Unicode/source.obj
+         .\Debug_Unicode/strmctl.obj
+         .\Debug_Unicode/sysclock.obj
+         .\Debug_Unicode/transfrm.obj
+         .\Debug_Unicode/transip.obj
+         .\Debug_Unicode/videoctl.obj
+         .\Debug_Unicode/vtrans.obj
+         .\Debug_Unicode/winctrl.obj
+         .\Debug_Unicode/winutil.obj
+         .\Debug_Unicode/wxdebug.obj
+         .\Debug_Unicode/wxlist.obj
+         .\Debug_Unicode/wxutil.obj
+         baseclasses.vcxproj -> D:\Extras\DirectShow\Samples\C++\DirectShow\BaseClasses\.\Debug_Unicode\BaseClasses.lib
+     1>已完成生成项目“D:\Extras\DirectShow\Samples\C++\DirectShow\BaseClasses\baseclasses.vcxproj”(Rebuild 个目标)的操作。
+
+生成成功。
+
+已用时间 00:00:01.94
